@@ -3,7 +3,7 @@ Schedule Analysis
 - on grid view
 - highlight top element of schedule
 - Grab class shiftHeader:
-<div class="shiftHeader"><div class="problemIcon NoProblem" tooltiptext="undefined"></div><span class="name">Riverbend Branch Library Assistant</span>
+# <div class="shiftHeader"><div class="problemIcon NoProblem" tooltiptext="undefined"></div><span class="name">Riverbend Branch Library Assistant</span>
 
 - open shift header to get shiftBody
 <div class="shiftBody"><div class="row" style="height: 15px;"><div class="Icon_ScheduledShiftBlue icon" tooltiptext="Shift">
